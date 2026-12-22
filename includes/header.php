@@ -1,7 +1,7 @@
 
 <?php
 if (!isset($judul_halaman)) {
-    $judul_halaman = "SIPENA";
+    $judul_halaman = "KELOMPOK SIPENA";
 }
 ?>
 
