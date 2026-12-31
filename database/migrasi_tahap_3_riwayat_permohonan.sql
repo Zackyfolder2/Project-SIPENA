@@ -1,0 +1,4 @@
+ALTER TABLE `riwayat_permohonan`
+    MODIFY COLUMN `status_sebelumnya` VARCHAR(30) DEFAULT NULL,
+    MODIFY COLUMN `status_baru` VARCHAR(30) DEFAULT NULL,
+    MODIFY COLUMN `keterangan` VARCHAR(255) DEFAULT NULL;
